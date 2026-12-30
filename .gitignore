@@ -1,0 +1,12 @@
+# MATLAB / Simulink
+slprj/
+*.slxc
+*.asv
+simulations_partial.mat
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# Not redistributed
+cropdata_updated.csv

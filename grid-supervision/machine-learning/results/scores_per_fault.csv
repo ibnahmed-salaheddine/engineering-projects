@@ -1,0 +1,25 @@
+method;fault;precision;recall;F1
+Thresholds;Normal;0.592;1.000;0.744
+Thresholds;Phase loss;1.000;1.000;1.000
+Thresholds;Substation loss;1.000;1.000;1.000
+Thresholds;Under-frequency;1.000;0.336;0.503
+SVM;Normal;0.993;0.993;0.993
+SVM;Phase loss;1.000;1.000;1.000
+SVM;Substation loss;1.000;1.000;1.000
+SVM;Under-frequency;0.993;0.993;0.993
+Random Forest;Normal;0.993;1.000;0.996
+Random Forest;Phase loss;1.000;1.000;1.000
+Random Forest;Substation loss;1.000;1.000;1.000
+Random Forest;Under-frequency;1.000;0.993;0.996
+XGBoost;Normal;1.000;1.000;1.000
+XGBoost;Phase loss;1.000;1.000;1.000
+XGBoost;Substation loss;1.000;1.000;1.000
+XGBoost;Under-frequency;1.000;1.000;1.000
+LSTM;Normal;0.993;0.986;0.989
+LSTM;Phase loss;1.000;1.000;1.000
+LSTM;Substation loss;1.000;1.000;1.000
+LSTM;Under-frequency;0.986;0.993;0.990
+CNN-LSTM;Normal;0.993;1.000;0.996
+CNN-LSTM;Phase loss;1.000;1.000;1.000
+CNN-LSTM;Substation loss;1.000;1.000;1.000
+CNN-LSTM;Under-frequency;1.000;0.993;0.996
